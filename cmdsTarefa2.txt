@@ -1,0 +1,35 @@
+    1  ls
+    2  sudo apt update
+    3  sudo apt upgrade -y
+    4  sudo apt install apache2 -y
+    5  sudo systemctl status apache2
+    6  sudo systemctl start apache2
+    7  sudo systemctl enable apache2
+    8  sudo git clone https://github.com/AlexandreMoreiraAlmeida/omeuprojetohtml.git
+    9  cd ~
+   10  git clone https://github.com/AlexandreMoreiraAlmeida/LI2025-Teste03.git
+   11  cd ~/LI2025-Teste03
+   12  mkdir A132396
+   13  cd A132396
+   14  echo "Teste de LI 2025/2026." > README.md
+   15  cat README.md
+   16  cd ..
+   17  git add A132396/README.md
+   18  git commit -m "2ª tarefa concluída"
+   19  git push origin main
+   20  cd ..
+   21  history > meuscomandoslocais.txt
+   22  cat meuscomandoslocais.txt
+   23  cd meuscomandoslocais.txt
+   24  history > meuscomandosAzure.txt
+   25  cd meuscomandosAzure.txt
+   26  git clone https://github.com/<seu-username>/LI2025-Teste04.git
+   27  git clone https://github.com/AlexandreMoreiraAlmeida/LI2025-Teste04.git
+   28  cd LI2025-Teste04
+   29  mkdir js css
+   30  cd js
+   31  echo "//ficheiro de script" > script.js
+   32  cd ../css
+   33  echo "" > style.css
+   34  cd ..
+   35  history > cmdsTarefa2.txt
